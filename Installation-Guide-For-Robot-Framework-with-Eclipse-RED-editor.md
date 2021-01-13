@@ -8,3 +8,4 @@
 8. Validate PIP version through command prompt
 9. Download RED editor for Eclipse from the Eclipse marketplace - RED editor is created by Nokia and is very stable
 10. Download Pydev from Eclipse market place for working with Python through eclispe IDE
+11. Download robotframework-selenium2library through PIP
