@@ -17,10 +17,14 @@
 ![](https://user-images.githubusercontent.com/36738382/104571528-192f5380-564b-11eb-8f5e-da13a02e02f1.png)
 9. Download RED editor for Eclipse from the Eclipse marketplace - RED editor is created by Nokia and is very stable
 Navigation: Open Eclipse-->Help-->Eclipse Market Place
+
 ![](https://user-images.githubusercontent.com/36738382/104571939-95c23200-564b-11eb-883f-2f30dcab5d0a.png)
+
 10. Download Pydev from Eclipse market place for working with Python through eclispe IDE
 Navigation: Open Eclipse-->Help-->Eclipse Market Place
+
 ![](https://user-images.githubusercontent.com/36738382/104572271-ab375c00-564b-11eb-97a3-84b29f93c677.png)
+
 11. Download robotframework-selenium2library through PIP
 Open Command prompt Navigate to the Python script location and type/paste the PIP command to download RobotFramework
 [PIP command for Robot Framework](https://pypi.org/project/robotframework-selenium2library/)
