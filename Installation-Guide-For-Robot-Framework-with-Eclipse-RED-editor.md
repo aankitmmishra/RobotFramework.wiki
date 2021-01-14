@@ -1,7 +1,11 @@
 1. Download and Install Java
+[URL](https://www.java.com/en/download/)
 2. Download and Install Eclipse IDE
+[URL](https://www.eclipse.org/downloads/)
 3. Download and Install Python
+[URL](https://www.python.org/downloads/)
 4. Update Environment variables with Python path on a Windows machine
+
 5. Update Environment variables with python/script on your windows machine - This is to access PIP
 6. Validate JAVA version through command prompt
 7. Validate Python version through command prompt
