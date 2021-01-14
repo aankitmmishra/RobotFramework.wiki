@@ -5,7 +5,7 @@
 3. Download and Install Python
 [URL](https://www.python.org/downloads/)
 4. Update Environment variables with Python path on a Windows machine
-
+![Environment Setup Python](https://github.com/aankitmmishra/RobotFramework/issues/1#issue-785813874)
 5. Update Environment variables with python/script on your windows machine - This is to access PIP
 6. Validate JAVA version through command prompt
 7. Validate Python version through command prompt
