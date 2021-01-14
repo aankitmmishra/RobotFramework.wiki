@@ -7,6 +7,7 @@
 4. Update Environment variables with Python path on a Windows machine
 ![Environment Setup Python](https://user-images.githubusercontent.com/36738382/104568337-e20b7300-5647-11eb-8b39-931476357684.png)
 5. Update Environment variables with python/script on your windows machine - This is to access PIP
+![Within Python there is a script folder add the location of script folder](https://user-images.githubusercontent.com/36738382/104569080-c5bc0600-5648-11eb-96a8-53ae085be779.png)
 6. Validate JAVA version through command prompt
 7. Validate Python version through command prompt
 8. Validate PIP version through command prompt
