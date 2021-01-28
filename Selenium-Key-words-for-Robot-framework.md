@@ -1,0 +1,1 @@
+[Keyword for Robot Framework](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Click%20Element)
