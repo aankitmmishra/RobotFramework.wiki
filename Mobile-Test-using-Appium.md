@@ -17,6 +17,7 @@ Appium is an open-source Mobile test automation framework used for testing nativ
 * Android SDK
 * Microsoft .net-Appium needs for background
 * APK File
+
 Node JS
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
