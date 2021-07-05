@@ -19,9 +19,12 @@ Appium is an open-source Mobile test automation framework used for testing nativ
 * APK File
 Node JS
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+
 Appium Server
 [http://appium.io/](http://appium.io/)
+
 Robot Framework-Appium Library
 [https://github.com/serhatbolsu/robotframework-appiumlibrary](https://github.com/serhatbolsu/robotframework-appiumlibrary)
+
 Android SDK Installer
 [https://developer.android.com/studio](https://developer.android.com/studio)
